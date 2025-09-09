@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuario</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <main id="form_container">
+        <div id="form_header">
+            <h1 id="form_title">
+                Criar cadastro
+            </h1>
+            <button class="btn_default">
+                <i class="fa-solid fa-right-to-bracket"></i>
+            </button class="btn_default">
+        </div>
+
+        <form id="form">
+            
+                <fieldset>
+                    <legend>Dados Pessoais:</legend>
+                    <div class="input_box ">
+                        <label
+                         for="nome"
+                        class="form_label"
+                        >Primeiro Nome</label>
+                        <div class ="input_field" >
+                            <input type="text"
+                            name="nome"
+                            id="nome"
+                            placeholder="Digite seu nome"
+                            class="form_control" >
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                    <div class="input_box">
+                        <label
+                         for="sobrenome"
+                        class="form_label"
+                        >Sobrenome</label>
+                        <div class ="input_field" >
+                            <input type="text"
+                            name="sobrenome"
+                            id="sobrenome"
+                            placeholder="Digite seu sobrenome"
+                            class="form_control" >
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                    
+                    <div class="input_box">
+                        <label
+                        for="Rg"
+                        class="form_label"
+                        >Rg</label>
+                        <div class="input_field">
+                            <input type="text"
+                            name="rg"
+                            id="rg"
+                            placeholder="XX.XXX.XXX-X"
+                            class="form_control">
+                            <i class="fa-solid fa-address-card"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                    <div class="input_box">
+                        <label
+                        for="cpf"
+                        class="form_label"
+                        >CPF</label>
+                        <div class="input_field">
+                            <input type="text"
+                            name="cpf"
+                            id="cpf"
+                            placeholder="XXX.XXX.XXX-XX"
+                            class="form_control">
+                             
+                            <i class="fa-solid fa-address-card"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                    <div class="input_box">
+                        <label
+                        for="email"
+                        class="form_label"
+                        >E-mail</label>
+                        <div class ="input_field">
+                            <input type="email"
+                            name="email"
+                            id="email"
+                            placeholder="exemplo@email.com"
+                            class="form_control">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                    <div class="input_box">
+                        <label
+                        for="telefone"
+                        class="form_label"
+                        >Telefone (Celular)</label>
+                        <div class ="input_field">
+                            <input type="tel"
+                            name="telefone"
+                            id="telefone"
+                            placeholder="(99)9999-9999"
+                            class="form_control">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Dados Residencia:</legend>
+
+                    <div class="input_box">
+                        <label for="residencia" class="form_label" id="residencia">Residência</label>
+                        <div class="input_field">
+                            <select name="residencia" id="residencia" class="form_control">
+                                <option value="" disabled selected>Selecione</option>                                
+                                <option value="Rua">Rua (R.)</option>
+                                <option value="Avenida">Avenida (Av.)</option>
+                                <option value="Alameda">Alameda (Al.)</option>
+                                <option value="Praça">Praça (Pç.)</option>
+                                <option value="Rodovia">Rodovia (Rod.)</option>
+                                <option value="Travessa">Travessa (Tv.)</option>
+                                <option value="Viela">Viela (Vl.)</option>
+                                <option value="Parque">Parque</option>
+                                <option value="Jardim">Jardim</option>
+                            </select>
+                            <i class="fa-solid fa-road"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+
+                    <div class="input_box">
+                        <label
+                        for="endereco"
+                        class="form_label"
+                        >Endereço</label>
+                        <div class ="input_field">
+                            <input type="text"
+                            name="endereco"
+                            id="endereco"
+                            placeholder="Digite seu endereco"
+                            class="form_control">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+
+                    <div class="input_box">
+                        <label
+                        for="complemento"
+                        class="form_label"
+                        >Complemento</label>
+                        <div class ="input_field">
+                            <input type="text"
+                            name="complemento"
+                            id="complemento"
+                            placeholder="Complemento (Ex: Norte)"
+                            class="form_control">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+
+                    <div class="input_box">
+                        <label
+                        for="cidade"
+                        class="form_label"
+                        >Cidade</label>
+                        <div class ="input_field">
+                            <input type="text"
+                            name="cidade" 
+                            id="cidade"
+                            placeholder="Cidade"
+                            class="form_control">
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+
+                    <div class="input_box">
+                        <label for="estado" class="form_label" id="estado" >Estado</label>
+                        <div class="input_field">
+                            <select name="estado" id="estado" class="form_control">
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="AC">Acre (AC)</option>
+                                <option value="AL">Alagoas (AL)</option>
+                                <option value="AP">Amapá (AP)</option>
+                                <option value="AM">Amazonas (AM)</option>
+                                <option value="BA">Bahia (BA)</option>
+                                <option value="CE">Ceará (CE)</option>
+                                <option value="DF">Distrito Federal (DF)</option>
+                                <option value="ES">Espírito Santo (ES)</option>
+                                <option value="GO">Goiás (GO)</option>
+                                <option value="MA">Maranhão (MA)</option>
+                                <option value="MT">Mato Grosso (MT)</option>
+                                <option value="MS">Mato Grosso do Sul (MS)</option>
+                                <option value="MG">Minas Gerais (MG)</option>
+                                <option value="PA">Pará (PA)</option>
+                                <option value="PB">Paraíba (PB)</option>
+                                <option value="PR">Paraná (PR)</option>
+                                <option value="PE">Pernambuco (PE)</option>
+                                <option value="PI">Piauí (PI)</option>
+                                <option value="RJ">Rio de Janeiro (RJ)</option>
+                                <option value="RN">Rio Grande do Norte (RN)</option>
+                                <option value="RS">Rio Grande do Sul (RS)</option>
+                                <option value="RO">Rondônia (RO)</option>
+                                <option value="RR">Roraima (RR)</option>
+                                <option value="SC">Santa Catarina (SC)</option>
+                                <option value="SP">São Paulo (SP)</option>
+                                <option value="SE">Sergipe (SE)</option>
+                                <option value="TO">Tocantins (TO)</option>
+                            </select>
+                            <i class="fa-solid fa-flag"></i>
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+
+                    <div class="input_box">
+                        <label
+                        for="cep"
+                        class="form_label"
+                        >CEP</label>
+                        <div class ="input_field">
+                            <input type="text"
+                            name="cep" 
+                            id="cep"
+                            placeholder="CEP"
+                            class="form_control">
+                            <i class="fa-solid fa-map-location-dot"></i>                      
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Grau de Instrução</legend>
+                
+                    <div class="radio_box">
+                        <input type="radio" id="fundamental_incompleto" name="grau_instrucao" value="fundamental_incompleto" />
+                        <label for="fundamental_incompleto">Ensino Fundamental Incompleto</label>
+                    </div>
+                
+                    <div class="radio_box">
+                        <input type="radio" id="fundamental_completo" name="grau_instrucao" value="fundamental_completo" />
+                        <label for="fundamental_completo">Ensino Fundamental Completo</label>
+                    </div>
+                
+                    <div class="radio_box">
+                        <input type="radio" id="medio_incompleto" name="grau_instrucao" value="medio_incompleto" />
+                        <label for="medio_incompleto">Ensino Médio Incompleto</label>
+                    </div>
+                
+                    <div class="radio_box">
+                        <input type="radio" id="medio_completo" name="grau_instrucao" value="medio_completo" />
+                        <label for="medio_completo">Ensino Médio Completo</label>
+                    </div>
+                
+                    <div class="radio_box">
+                        <input type="radio" id="superior_incompleto" name="grau_instrucao" value="superior_incompleto" />
+                        <label for="superior_incompleto">Superior Incompleto</label>
+                    </div>
+                
+                    <div class="radio_box">
+                        <input type="radio" id="superior_completo" name="grau_instrucao" value="superior_completo" />
+                        <label for="superior_completo">Superior Completo</label>
+                    </div>
+            
+                
+                    <div class="input_box">
+                        <label for="curso" class="form_label">Curso</label>
+                        <div class="input_field">
+                            <input type="text" name="curso" id="curso" placeholder="Curso" class="form_control">  
+                            <i class="fa-solid fa-school"></i>                  
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                
+                    <div class="input_box">
+                        <label for="anoDeConclusao" class="form_label">Ano de conclusão do curso</label>
+                        <div class="input_field">
+                            <input type="text" name="anoDeConclusao" id="anoDeConclusao" placeholder="Ano que o curso foi concluído" class="form_control">
+                            <i class="fa-solid fa-graduation-cap"></i>                      
+                        </div>
+                        <span class="erro"></span>
+                    </div>
+                        
+                </fieldset>
+
+                <button class="btn_default" type="submit">
+                    <i class="fa-solid fa-check"></i>
+                    Enviar Dados
+                </button class="btn_default">
+        </form>
+
+    </main>
+
+    
+</body>
+</html>
